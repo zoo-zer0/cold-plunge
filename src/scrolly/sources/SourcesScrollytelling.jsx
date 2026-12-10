@@ -41,7 +41,7 @@ const SourcesScrollytelling = () =>{
                         And out of 212 studies,
                         <br></br>
                         <br></br><span className="highlight boy-blue">143</span> consisted only of men,
-                        <span className="highlight">69</span> had both male and female participants,
+                        <span className="highlight">45</span> had both male and female participants,
                         <br></br>and only <span className="highlight girl-pink">11</span> were female-focused studies.
                         <br></br>
                         <br></br>Additionally, <span className="highlight gray">13</span> did not include any information about the gender of participants.
@@ -57,7 +57,7 @@ const SourcesScrollytelling = () =>{
   <br></br>
   <span className="highlight boy-blue">67.5%</span> men-only studies,
   <br />
-  <span style={{backgroundColor:"#9d92d1ff"}} className="highlight">32.5%</span> mixed-gender,
+  <span style={{backgroundColor:"#9d92d1ff"}} className="highlight">21.2%</span> mixed-gender,
   and only 
   <br></br>
   <span className="highlight girl-pink">5.2%</span> focused on women.
